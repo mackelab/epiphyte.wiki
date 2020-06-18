@@ -2,5 +2,5 @@
 
 ### To start from complete scratch on a machine without Python installed:
 
-
+[Mac](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Installation)
 
