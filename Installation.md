@@ -1,3 +1,63 @@
 ## From scratch (no Python):
 
-### Mac
+### Mac:
+
+Mac OS X comes with Python 2.7 pre-installed. However, for this software Python 3.7 is needed. <sup>[1](#myfootnote1)</sup>
+
+Here's a step-by-step for installing Python 3.* and Homebrew, the developer-preferred package manager, onto Mac OS X<sup>[1](#myfootnote1)</sup>: 
+1. Download and install [OSX-GCC-Installer](https://github.com/not-kennethreitz/osx-gcc-installer#readme) (Only if Xcode is not already installed).
+2. Open Terminal, install Homebrew:
+
+`$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` 
+
+3. Insert the Homebrew directory at the top of your PATH environmental variable by adding the following line at the bottom of your `~/.profile` file:
+
+`export PATH="/usr/local/opt/python/libexec/bin:$PATH"`
+
+4. Install Python 3 by running the following line in your Terminal:
+
+`brew install python`
+
+5. Homebrew will automatically install `pip`, a robust package manage specifically for Python, but does not include any Virtual Environment managers. Next, install the virtual environment manager, Conda, instructions [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/macos.html). We recommend installing the minimal version, Miniconda, for the purposes of this project. 
+
+6. Create a new environment by running the following line in your Terminal:
+
+`conda create --name dhv python=3.7`
+
+and activate the new environment by entering:
+
+`conda activate dhv`
+
+Now, you can mess with the packages in the virtual environment without affecting others on your machine. 
+
+7. Within the `dhv` environment, install git via:
+
+`conda install -c anaconda git`
+
+8. Clone the DHV_deploy package:  
+
+`git clone https://github.com/mackelab/DeepHumanVision_deploy.git`
+
+9. Install the  required packages:
+
+`pip install -r requirements.txt`
+
+10. Go to the top-level folder DeepHumanVision_deploy and install the package itself
+
+`pip install -e .`
+
+11. Download and install docker [here](https://www.docker.com/get-started) (for Mac, Docker Desktop includes Docker Compose). Test the installation by running the following line in Terminal: 
+
+`docker run --rm hello-world`
+
+12. Check if DataJoint is installed correctly by running 
+
+
+
+
+
+
+***
+
+References:
+* <a name="myfootnote1">1</a>: https://docs.python-guide.org/starting/install3/osx/
