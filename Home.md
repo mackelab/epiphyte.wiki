@@ -1,6 +1,6 @@
-# Welcome to the DeepHumanVision_deploy wiki!
+## Welcome to the DeepHumanVision_deploy wiki!
 
-## To start from complete scratch on a machine without Python installed:
+### To start from complete scratch on a machine without Python installed:
 
 
 
