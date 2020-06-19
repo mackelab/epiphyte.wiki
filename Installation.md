@@ -62,6 +62,13 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 `sudo dock-compose up -d`
 
+13. Re-configure the PATH_TO_REPO variable in DeepHumanVision_deploy/database/config.py to the path leading to the directory where DHV_deploy is installed. 
+
+14. Run database/database_set_up.ipynb to fill the database with mock data. 
+
+15. Finished??
+
+
 
 ***
 
