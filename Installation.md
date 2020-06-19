@@ -52,8 +52,13 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 12. Check if DataJoint is installed correctly by running 
 
+### Linux (currently support Ubuntu & Fedora):
 
 
+
+11. Install docker via Command Line [here](https://hub.docker.com/search?q=&type=edition&offering=community&operating_system=linux). Test the installation by running the following line in Terminal: 
+
+`docker run --rm hello-world`
 
 
 
