@@ -58,18 +58,9 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 11. Install docker via Command Line [here](https://hub.docker.com/search?q=&type=edition&offering=community&operating_system=linux), followed by docker compose, [here](https://docs.docker.com/compose/install/). 
 
-12. Navigate up a level and make a new directory to launch the datajoint docker container from. To do so, run the following from Terminal:
+12. After checking that docker and docker-compose are installed correctly, set up the datajoint database by running the following command in Terminal:
 
-` $ cd  ..`
-
-` $ mkdir mysql-docker`
-
-` $ cd mysql-docker`
-
- `$ wget https://raw.githubusercontent.com/datajoint/mysql-docker/slim/docker-compose.yml`
-
- `$ sudo docker-compose up -d `
-
+`sudo dock-compose up -d`
 
 
 ***
