@@ -38,7 +38,7 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 `git clone https://github.com/mackelab/DeepHumanVision_deploy.git`
 
-9. Install the  required packages:
+9. Navigate to the DeepHumanVision_deploy directory and install the required packages:
 
 `pip install -r requirements.txt`
 
