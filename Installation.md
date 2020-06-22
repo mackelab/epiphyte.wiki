@@ -62,9 +62,20 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 `sudo dock-compose up -d`
 
+then, test the mysql build by entering: 
+
+`mysql -h 127.0.0.1 -u root -P 3306`
+
+If either of the above commands do not work, please refer to [common mysql errors.](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Troubleshooting)
+
 13. Re-configure the PATH_TO_REPO variable in DeepHumanVision_deploy/database/config.py to the path leading to the directory where DHV_deploy is installed. 
 
 14. Run database/database_set_up.ipynb to fill the database with mock data. 
+
+- troubleshooting:
+
+if $ mysql -h 127.0.0.1 -u root -p
+Enter password: [type in your old password]
 
 15. Finished??
 
