@@ -50,7 +50,19 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 `docker run --rm hello-world`
 
-12. Check if DataJoint is installed correctly by running 
+12. From within the DHV_deploy top level (`/home/user/../DeepHumanVision_deploy/`), set up the datajoint database by running the following command in Terminal:
+
+`sudo dock-compose up -d`
+
+then, test the mysql build by entering: 
+
+`mysql -h 127.0.0.1 -u root -P 3306`
+
+If either of the above commands do not work, please refer to [common mysql errors.](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Troubleshooting#mysql-issues)
+
+13. Re-configure the PATH_TO_REPO variable in DeepHumanVision_deploy/database/config.py to the path leading to the directory where DHV_deploy is installed. 
+
+14. Run database/database_set_up.ipynb to fill the database with mock data. 
 
 ### Linux (currently support Ubuntu & Fedora):
 
