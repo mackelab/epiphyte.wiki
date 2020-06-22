@@ -4,3 +4,4 @@
 
 [Mac](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Installation)
 
+[Linux](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Installation#linux-currently-support-ubuntu--fedora)
