@@ -54,11 +54,39 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 ### Linux (currently support Ubuntu & Fedora):
 
+1. Instructions for installing Python3 via command line are available for the various Linux distributions [here.](https://docs.python-guide.org/starting/install3/linux/)
 
+2. Next, install the virtual environment manager, Conda, instructions [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html). We recommend installing the minimal version, Miniconda, for the purposes of this project. 
 
-11. Install docker via Command Line [here](https://hub.docker.com/search?q=&type=edition&offering=community&operating_system=linux), followed by docker compose, [here](https://docs.docker.com/compose/install/). 
+3. Create a new environment by running the following line in your Terminal:
 
-12. After checking that docker and docker-compose are installed correctly, set up the datajoint database by running the following command in Terminal:
+`conda create --name dhv python=3.7`
+
+and activate the new environment by entering:
+
+`conda activate dhv`
+
+Now, you can mess with the packages in the virtual environment without affecting others on your machine. 
+
+4. Within the `dhv` environment, install git via:
+
+`conda install -c anaconda git`
+
+5. Clone the DHV_deploy package:  
+
+`git clone https://github.com/mackelab/DeepHumanVision_deploy.git`
+
+6. Navigate to the DeepHumanVision_deploy directory and install the required packages:
+
+`pip install -r requirements.txt`
+
+7. Go to the top-level folder DeepHumanVision_deploy and install the package itself
+
+`pip install -e .`
+
+8. Install docker via Command Line [here](https://hub.docker.com/search?q=&type=edition&offering=community&operating_system=linux), followed by docker compose, [here](https://docs.docker.com/compose/install/). 
+
+9. After checking that docker and docker-compose are installed correctly, set up the datajoint database by running the following command in Terminal:
 
 `sudo dock-compose up -d`
 
@@ -66,18 +94,13 @@ then, test the mysql build by entering:
 
 `mysql -h 127.0.0.1 -u root -P 3306`
 
-If either of the above commands do not work, please refer to [common mysql errors.](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Troubleshooting)
+If either of the above commands do not work, please refer to [common mysql errors.](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Troubleshooting#mysql-issues)
 
-13. Re-configure the PATH_TO_REPO variable in DeepHumanVision_deploy/database/config.py to the path leading to the directory where DHV_deploy is installed. 
+10. Re-configure the PATH_TO_REPO variable in DeepHumanVision_deploy/database/config.py to the path leading to the directory where DHV_deploy is installed. 
 
-14. Run database/database_set_up.ipynb to fill the database with mock data. 
+11. Run database/database_set_up.ipynb to fill the database with mock data. 
 
-- troubleshooting:
-
-if $ mysql -h 127.0.0.1 -u root -p
-Enter password: [type in your old password]
-
-15. Finished??
+12. Finished??
 
 
 
