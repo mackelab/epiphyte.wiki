@@ -1,17 +1,20 @@
-### Docker issues
+## Docker issues
 
 
-### sudo docker-compose up -d not working
+### `sudo docker-compose up -d` not working
 
+This line attempts to configure a datajoint database using an existing docker-image. To diagnose the issue, try the following steps: 
 
+* `sudo docker-compose ps` if nothing is returned, then the issue is likely with docker-compose. Make sure the install is correct and that the config files are in the expected places. 
 
+[Otherwise, check here.](https://github.com/docker/compose/issues/4181)
 
 ***
 
 ## MYSQL issues
 
 
-### mysql -h 127.0.0.1 -u root -P 3306 
+### `mysql -h 127.0.0.1 -u root -P 3306` not working
 
 Depending on the error, a couple things could be wrong. Most commonly, the issue is that mysql is not running in the background and thus can't be logged into. 
 
