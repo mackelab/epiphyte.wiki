@@ -2,23 +2,51 @@
 
 ### Mac:
 
+**Note: this tutorial is written for macOS Catalina. There may be small differences if you are using an older OS.**
+
 Mac OS X comes with Python 2.7 pre-installed. However, for this software Python 3.7 is needed. <sup>[1](#myfootnote1)</sup>
 
 Here's a step-by-step for installing Python 3.* and Homebrew, the developer-preferred package manager, onto Mac OS X<sup>[1](#myfootnote1)</sup>: 
 1. Download and install [OSX-GCC-Installer](https://github.com/not-kennethreitz/osx-gcc-installer#readme) (Only if Xcode is not already installed).
+
 2. Open Terminal, install Homebrew:
 
-`$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` 
+    `$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` 
 
 3. Insert the Homebrew directory at the top of your PATH environmental variable by adding the following line at the bottom of your `~/.profile` file:
 
-`export PATH="/usr/local/opt/python/libexec/bin:$PATH"`
+    `export PATH="/usr/local/opt/python/libexec/bin:$PATH"`
 
 4. Install Python 3 by running the following line in your Terminal:
 
-`brew install python`
+    `brew install python`
 
 5. Homebrew will automatically install `pip`, a robust package manage specifically for Python, but does not include any Virtual Environment managers. Next, install the virtual environment manager, Conda, instructions [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/macos.html). We recommend installing the minimal version, Miniconda, for the purposes of this project. 
+
+6. The database runs via MySQL, version 5.7. Install MySQL 5.7 by running in Terminal: 
+
+    `brew install mysql@5.7`
+
+> Homebrew has features which allow MySQL to work on macOS in a more Linux-friendly way. To use these features, run:
+
+    `brew tap homebrew/services`
+
+> Load and start the MySQL server:
+
+    `brew services start mysql@5.7`
+
+> Check that the server is running:
+
+    `brew services list`
+
+> Link the brew installation of MySQL to any other pre-existing installations:
+
+    `brew link --force mysql@5.7`
+
+> Verify the installation by checking the version:
+
+    `mysql -V`
+
 
 6. Create a new environment by running the following line in your Terminal:
 
@@ -59,6 +87,8 @@ then, test the mysql build by entering:
 `mysql -h 127.0.0.1 -u root -P 3306`
 
 If either of the above commands do not work, please refer to [common mysql errors.](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Troubleshooting#mysql-issues)
+
+13.  Run `jupyter lab` 
 
 13. Re-configure the PATH_TO_REPO variable in DeepHumanVision_deploy/database/config.py to the path leading to the directory where DHV_deploy is installed. 
 
