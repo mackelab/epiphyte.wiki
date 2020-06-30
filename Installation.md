@@ -99,7 +99,7 @@ Here's a step-by-step for installing Python 3.* and Homebrew, the developer-pref
 
     Set the variable to:
 
-    `PATH_TO_REPO = `your/local/installation/of/DHV_deply`
+    `PATH_TO_REPO = your/local/installation/of/DHV_deply`
 
     and save the file. 
 
@@ -110,6 +110,7 @@ Here's a step-by-step for installing Python 3.* and Homebrew, the developer-pref
     You will be prompted for your database username and password. These are pre-set by MySQL. Enter: 
     
     > `Please enter DataJoint username:  root`
+
     > `Please enter DataJoint password:` (enter nothing; pressing enter to skip)
 
     The output should be: 
