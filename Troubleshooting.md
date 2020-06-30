@@ -18,6 +18,16 @@ This line attempts to configure a datajoint database using an existing docker-im
 
 Depending on the error, a couple things could be wrong. Most commonly, the issue is that mysql is not running in the background and thus can't be logged into. 
 
+#### if error is `mysql not found`: 
+
+* most likely, this is an issue with the path. 
+1. try: `export PATH=${PATH}:/usr/local/mysql/bin` 
+2. re-run the original line. if the error is gone, add the above line to your `./bash-profile`. 
+
+#### if error is `ERROR 2003 (HY000): Can’t connect to MySQL server on ‘127.0.0.1’ (111)`:
+
+**Note: if on Linux, proceed. if on macOS, exact commands may differ.**
+
 Fix: 
 https://www.tecmint.com/fix-error-2003-hy000-cant-connect-to-mysql-server-on-127-0-0-1-111/  
 
