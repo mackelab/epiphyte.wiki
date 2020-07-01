@@ -54,6 +54,9 @@ Summary:
 * Get the port information for where mysql is running by: `sudo netstat -lnp | grep mysql` (default is 3306)
 * Try logging into mysql again using that port: `mysql -h 127.0.0.1 -u root -P <port>` (replacing <port> with the number given in the previous step)
 
+If should now be possible to run the MySQL server from Terminal and within a Jupyter notebook. 
+
+
 #### if output of `brew postinstall mysql@5.7` includes `Warning: The post-install step did not complete successfully.`:
 
 This may be caused by completing installs of MySQL. 
