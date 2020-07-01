@@ -36,7 +36,7 @@ https://www.tecmint.com/fix-error-2003-hy000-cant-connect-to-mysql-server-on-127
 Summary: 
 * If `ps -Af | grep mysqld` only returns an entry with the user name and not with `mysql`, similar to:
     
-    `al       18214 18159  0 13:01 pts/4    00:00:00 grep mysqld`
+    >`al       18214 18159  0 13:01 pts/4    00:00:00 grep mysqld`
     
     then mysql is not running and needs to be started. 
 
@@ -44,6 +44,13 @@ Summary:
 
     for macOS with Homebrew, try running: `brew services start mysql@5.7`
 * Check again by running `ps -Af | grep mysqld`
+    Output should now look something like: 
+
+    >`mysql    18365     1 30 13:04 ?        00:00:01 /usr/libexec/mysqld --basedir=/usr`
+
+    >`al       18410 18159  0 13:04 pts/4    00:00:00 grep mysqld`
+
+
 * Get the port information for where mysql is running by: `sudo netstat -lnp | grep mysql` (default is 3306)
 * Try logging into mysql again using that port: `mysql -h 127.0.0.1 -u root -P <port>` (replacing <port> with the number given in the previous step)
 
