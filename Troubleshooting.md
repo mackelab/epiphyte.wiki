@@ -39,3 +39,9 @@ Try running: `sudo systemctl start mysql.service` and/or `sudo service mysqld st
 * Check again by running `ps -Af | grep mysqld`
 * Get the port information for where mysql is running by: `sudo netstat -lnp | grep mysql` (default is 3306)
 * Try logging into mysql again using that port: `mysql -h 127.0.0.1 -u root -P <port>` (replacing <port> with the number given in the previous step)
+
+#### if output of `brew postinstall mysql@5.7` includes `Warning: The post-install step did not complete successfully.`:
+
+This may be caused by completing installs of MySQL. 
+
+For possible solutions, refer [here](https://stackoverflow.com/questions/50874931/the-post-install-step-did-not-complete-successfully-mysql-mac-os-sierra). 
