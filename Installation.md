@@ -151,7 +151,7 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 `pip install -e .`
 
-8. Install docker via Command Line [here](https://hub.docker.com/search?q=&type=edition&offering=community&operating_system=linux), followed by docker compose, [here](https://docs.docker.com/compose/install/). 
+8. Install docker via Command Line [here](https://docs.docker.com/engine/install/), followed by docker compose, [here](https://docs.docker.com/compose/install/). 
 
 9. After checking that docker and docker-compose are installed correctly, set up the datajoint database by running the following command in Terminal:
 
