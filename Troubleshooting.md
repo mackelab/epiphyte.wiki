@@ -1,4 +1,4 @@
-## Docker issues
+## <font color='red'> Docker issues </font>
 
 
 ### `sudo docker-compose up -d` not working
@@ -11,12 +11,18 @@ This line attempts to configure a datajoint database using an existing docker-im
 
 ***
 
+***
+
+
 ## MYSQL issues
 
 
 ### `mysql -h 127.0.0.1 -u root -P 3306` not working
 
 Depending on the error, a couple things could be wrong. Most commonly, the issue is that mysql is not running in the background and thus can't be logged into. 
+
+
+***
 
 #### if error is `mysql not found`: 
 
@@ -56,6 +62,19 @@ Summary:
 
 If should now be possible to run the MySQL server from Terminal and within a Jupyter notebook. 
 
+
+#### if error is `ERROR 1045 (28000): Access denied for user 'al'@'172.18.0.1' (using password: NO)`:
+
+This can occur from running `mysql -h 127.0.0.1 -u root -P 3306` or `mysql -h 127.0.0.1 -u root`. 
+
+Fix: 
+1. Try running the mysql command with an additional argument forcing the password prompt: 
+    `mysql -h 127.0.0.1 -u root -p`
+2. The terminal should request a password entry: 
+    `Enter password:`
+    If you have not yet reconfigured your password nor have altered the docker-compose.yaml file, the password will be `simple`
+    Note: it is important to change this password once you are running a stable database. For information on how to do so within the DataJoint framework, go [here](). 
+3. If everything worked, then you will enter the MySQL monitor and now have access to the MySQL server. 
 
 #### if output of `brew postinstall mysql@5.7` includes `Warning: The post-install step did not complete successfully.`:
 
