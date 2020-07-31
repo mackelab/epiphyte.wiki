@@ -63,7 +63,7 @@ Summary:
 If should now be possible to run the MySQL server from Terminal and within a Jupyter notebook. 
 
 
-#### if error is `ERROR 1045 (28000): Access denied for user 'al'@'172.18.0.1' (using password: NO)`:
+#### if error is `ERROR 1045 (28000): Access denied for user 'user'@'172.18.0.1' (using password: NO)`:
 
 This can occur from running `mysql -h 127.0.0.1 -u root -P 3306` or `mysql -h 127.0.0.1 -u root`. 
 
