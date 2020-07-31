@@ -155,7 +155,7 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 9. After checking that docker and docker-compose are installed correctly, set up the datajoint database by running the following command in Terminal:
 
-`sudo dock-compose up -d`
+`sudo docker-compose up -d`
 
 then, test the mysql build by entering: 
 
