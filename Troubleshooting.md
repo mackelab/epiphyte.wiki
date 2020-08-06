@@ -49,7 +49,7 @@ Summary:
     then mysql is not running and needs to be started. 
 
     for Linux, try running: `sudo systemctl start mysql.service` and/or `sudo service mysqld start` 
-    *  If either of these return: `Failed to start mysqld.service: Unit mysqld.service not found.`, refer [here]().
+    *  If either of these return: `Failed to start mysqld.service: Unit mysqld.service not found.`, refer [here](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Troubleshooting#if-error-is-failed-to-start-mysqldservice-unit-mysqldservice-not-found).
     for macOS with Homebrew, try running: `brew services start mysql@5.7`
 * Check again by running `ps -Af | grep mysqld`
     Output should now look something like: 
