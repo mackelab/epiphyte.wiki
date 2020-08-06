@@ -99,8 +99,8 @@ Likely, a new update for MySQL has been released, or some part of your original 
 For Ubuntu, try:
 1.  `sudo apt-get update`, followed by, 
 2.  `sudo apt-get install mysql-server`
-4.  Restart MySQL: `sudo systemctl start mysql.service`
-3. Then run `ps -Af | grep mysqld`. The output should resemble: 
+3.  Restart MySQL: `sudo systemctl start mysql.service`
+4. Then run `ps -Af | grep mysqld`. The output should resemble: 
 
     > `mysql       7186       1  2 12:34 ?        00:00:00 /usr/sbin/mysqld`
 
