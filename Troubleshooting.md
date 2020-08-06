@@ -32,6 +32,8 @@ Depending on the error, a couple things could be wrong. Most commonly, the issue
 
 * if the path is not the issue, make sure that MySQL is properly installed. 
 
+***
+
 #### if error is `ERROR 2003 (HY000): Can’t connect to MySQL server on ‘127.0.0.1’ (111)`:
 
 **Note: if on Linux, proceed. if on macOS, exact commands may differ.**
@@ -47,7 +49,7 @@ Summary:
     then mysql is not running and needs to be started. 
 
     for Linux, try running: `sudo systemctl start mysql.service` and/or `sudo service mysqld start` 
-
+    *  If either of these return: `Failed to start mysqld.service: Unit mysqld.service not found.`, refer [here]().
     for macOS with Homebrew, try running: `brew services start mysql@5.7`
 * Check again by running `ps -Af | grep mysqld`
     Output should now look something like: 
@@ -63,6 +65,8 @@ Summary:
 If should now be possible to run the MySQL server from Terminal and within a Jupyter notebook. 
 
 
+***
+
 #### if error is `ERROR 1045 (28000): Access denied for user 'user'@'172.18.0.1' (using password: NO)`:
 
 This can occur from running `mysql -h 127.0.0.1 -u root -P 3306` or `mysql -h 127.0.0.1 -u root`. 
@@ -76,8 +80,27 @@ Fix:
     Note: it is important to change this password once you are running a stable database. For information on how to do so within the DataJoint framework, go [here](). 
 3. If everything worked, then you will enter the MySQL monitor and now have access to the MySQL server. 
 
+***
+
 #### if output of `brew postinstall mysql@5.7` includes `Warning: The post-install step did not complete successfully.`:
 
-This may be caused by completing installs of MySQL. 
+This may be caused by competing installs of MySQL. 
 
 For possible solutions, refer [here](https://stackoverflow.com/questions/50874931/the-post-install-step-did-not-complete-successfully-mysql-mac-os-sierra). 
+
+***
+
+#### if error is `Failed to start mysqld.service: Unit mysqld.service not found.`:
+
+Likely, a new update for MySQL has been released, or some part of your original MySQL build was incomplete/incorrect (these things happen). 
+
+For Ubuntu, try:
+1.  `sudo apt-get update`, followed by, 
+2.  `sudo apt-get install mysql-server`
+3. Then run `ps -Af | grep mysqld`. The output should resemble: 
+
+    > `mysql       7186       1  2 12:34 ?        00:00:00 /usr/sbin/mysqld`
+
+    >  `al         10799    5963  0 12:35 pts/2    00:00:00 grep --color=auto mysqld`
+
+
