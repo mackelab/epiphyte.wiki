@@ -84,6 +84,26 @@ Fix:
 
 ***
 
+#### if error is `ERROR 1698 (28000): Access denied for user 'root'@'localhost'`:
+
+Try: 
+
+1. `sudo mysql -u root`
+2. 
+
+
+    mysql> USE mysql;
+    mysql> CREATE USER 'YOUR_SYSTEM_USER'@'localhost' IDENTIFIED BY ''; 
+    mysql> GRANT ALL PRIVILEGES ON *.* TO 'YOUR_SYSTEM_USER'@'localhost';
+    mysql> UPDATE user SET plugin='auth_socket' WHERE User='YOUR_SYSTEM_USER';
+    mysql> FLUSH PRIVILEGES;
+    mysql> exit;
+
+3. `service mysql restart`
+$ service mysql restart
+
+***
+
 #### if output of `brew postinstall mysql@5.7` includes `Warning: The post-install step did not complete successfully.`:
 
 This may be caused by competing installs of MySQL. 
