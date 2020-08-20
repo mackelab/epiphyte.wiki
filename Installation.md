@@ -153,6 +153,10 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 8. Install docker via Command Line [here](https://docs.docker.com/engine/install/), followed by docker compose, [here](https://docs.docker.com/compose/install/). 
 
+9. Install mysql:
+
+    `sudo apt install mysql-client-core-8.0` (Ubuntu version 8.0.21 - 20.04.4)
+
 9. After checking that docker and docker-compose are installed correctly, set up the datajoint database by running the following command in Terminal:
 
 `sudo docker-compose up -d`
