@@ -71,10 +71,10 @@ If should now be possible to run the MySQL server from Terminal and within a Jup
 
 #### if error is `ERROR 1045 (28000): Access denied for user 'user'@'172.18.0.1' (using password: NO)`:
 
-This can occur from running `mysql -h 127.0.0.1 -u root -P 3306` or `mysql -h 127.0.0.1 -u root`. 
+This can occur from running `mysql -h 127.0.0.1 -u root -P 3306` or `mysql -h 127.0.0.1 -u root`, or from logging into the database from Jupyter without it being completely configured. 
 
 Fix: 
-1. Try running the mysql command with an additional argument forcing the password prompt: 
+1. In a new terminal, try running the mysql command with an additional argument forcing the password prompt: 
     `mysql -h 127.0.0.1 -u root -p`
 2. The terminal should request a password entry: 
     `Enter password:`
