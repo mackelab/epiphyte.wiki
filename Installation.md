@@ -145,7 +145,7 @@ Now, you can mess with the packages in the virtual environment without affecting
 
 6. Navigate to the DeepHumanVision_deploy directory and install the required packages:
 
-`pip install -r requirements.txt`
+`pip install -r requirements_pip.txt`
 
 7. Go to the top-level folder DeepHumanVision_deploy and install the package itself
 
