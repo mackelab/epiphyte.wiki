@@ -114,7 +114,7 @@ For possible solutions, refer [here](https://stackoverflow.com/questions/5087493
 
 #### if error is `Failed to start mysqld.service: Unit mysqld.service not found.`:
 
-Likely, a new update for MySQL has been released, or some part of your original MySQL build was incomplete/incorrect (these things happen). 
+Likely, a new update for MySQL has been released, or some part of your original MySQL build was incomplete/incorrect. 
 
 For Ubuntu, try:
 1.  `sudo apt-get update`, followed by, 
@@ -126,4 +126,10 @@ For Ubuntu, try:
 
     >  `al         10799    5963  0 12:35 pts/2    00:00:00 grep --color=auto mysqld`
 
+***
 
+#### if error is `"Can't connect to MySQL server on '127.0.0.1' ([SSL: SSLV3_ALERT_HANDSHAKE_FAILURE]`:
+
+As of writing (Jan 2024), DataJoint has not updated to Python versions > 3.9 ([here](https://github.com/datajoint/datajoint-python/issues/1007)). This may lead to the above error when trying to connect using `datajoint.conn()`. 
+
+Try downgrading the Python version to ≥3.7, ≤3.9.
