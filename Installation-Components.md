@@ -4,9 +4,9 @@ This page provides some details and further resources about the components used 
 
 
 ***
-## [Docker](https://docs.docker.com/get-started/overview/)
+## Docker
 
-From the Docker website:
+From the [Docker](https://docs.docker.com/get-started/overview/) website:
 > Docker provides the ability to package and run an application in a loosely isolated environment called a container. The isolation and security lets you run many containers simultaneously on a given host. Containers are lightweight and contain everything needed to run the application, so you don't need to rely on what's installed on the host. 
 
 ### [Docker Containers](https://docs.docker.com/guides/walkthroughs/what-is-a-container/)
