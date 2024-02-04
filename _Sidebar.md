@@ -1,6 +1,8 @@
 ## Quick Links
 
 ### Installation
-[Install from scratch](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Installation)
+[About the installation components](Installation-Components)
 
-[Troubleshooting](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Troubleshooting)
+[Install from scratch](Installation)
+
+[Troubleshooting](Troubleshooting)
