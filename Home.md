@@ -1,7 +1,7 @@
-## Welcome to the DeepHumanVision_deploy wiki!
+## Epiphyte Wiki
 
 ### To start from complete scratch on a machine without Python installed:
 
-[Mac](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Installation)
+[Mac](Installation)
 
-[Linux](https://github.com/mackelab/DeepHumanVision_deploy/wiki/Installation#linux-currently-support-ubuntu--fedora)
+[Linux](Installation#linux-currently-support-ubuntu--fedora)
