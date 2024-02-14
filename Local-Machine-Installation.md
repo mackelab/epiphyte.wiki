@@ -1,7 +1,4 @@
 
-
-#### *Note: These installation instructions assume that you are familiar Python and using command line interfaces. If you would like to set this package up from scratch (no assumed experience), check out the more robust instructions [here.](https://github.com/mackelab/Epiphyte/wiki/Installation)*
-
 ### Requirements:
 * OS: Linux or Mac/OSx
 * Python 3.5 or higher (either system-level, or in an IDE)
