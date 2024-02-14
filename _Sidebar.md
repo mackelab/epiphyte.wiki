@@ -3,6 +3,6 @@
 ### Installation
 [About the installation components](Installation-Components)
 
-[Install from scratch](Installation)
+[Local Machine Installation](Local-Machine-Installation)
 
 [Troubleshooting](Troubleshooting)
