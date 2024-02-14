@@ -1,7 +1,3 @@
 ## Epiphyte Wiki
 
-### To start from complete scratch on a machine without Python installed:
-
-[Mac](Installation)
-
-[Linux](Installation#linux-currently-support-ubuntu--fedora)
+### To install Epiphyte on your local machine, go [here](Local-Machine-Installation).
