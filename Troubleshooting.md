@@ -133,3 +133,5 @@ For Ubuntu, try:
 As of writing (Jan 2024), DataJoint has not updated to Python versions > 3.9 ([here](https://github.com/datajoint/datajoint-python/issues/1007)). This may lead to the above error when trying to connect using `datajoint.conn()`. 
 
 Try downgrading the Python version to ≥3.7, ≤3.9, or create a new virtual environment with an appropriate Python version.
+
+
